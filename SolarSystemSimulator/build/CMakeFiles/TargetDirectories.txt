@@ -1,0 +1,3 @@
+C:/Users/Gele/Documents/PROJECTS/graphics assignment/SolarSystemSimulator/build/CMakeFiles/SolarSystemSimulator.dir
+C:/Users/Gele/Documents/PROJECTS/graphics assignment/SolarSystemSimulator/build/CMakeFiles/edit_cache.dir
+C:/Users/Gele/Documents/PROJECTS/graphics assignment/SolarSystemSimulator/build/CMakeFiles/rebuild_cache.dir
